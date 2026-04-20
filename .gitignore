@@ -1,0 +1,60 @@
+# --- Basilisk install (downloaded by fast_install.sh) ---
+basilisk/
+basilisk.tar.gz
+
+# --- qcc cache / build dirs ---
+.qcc*/
+_*.c
+_*.h
+*.qpp.c
+
+# --- Compiled binaries (no extension; named after the .c file) ---
+part1/bump/bump
+part1/diffuse/diffuse
+part1/hello/hello
+part1/three_img/three_img
+
+# --- Object & dependency files ---
+*.o
+*.a
+*.so
+*.d
+
+# --- Simulation outputs ---
+*.dat
+*.gif
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.ppm
+*.pgm
+*.vtk
+*.vtu
+*.pvd
+*.bview
+log
+out
+err
+dump
+dump-*
+restart-*
+
+# Keep tracked assets (logo, figures used in docs)
+!.assets/**
+!**/saintVenant.png
+
+# --- Backups / scratch ---
+*.bak
+*.bak/
+*~
+*.swp
+*.swo
+
+# --- Editor / OS ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
