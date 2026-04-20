@@ -1,0 +1,53 @@
+#Fill in the following variables
+#-------------------------------
+#-------General Constants-------
+#-------------------------------
+#1. Precursor film height (precFilm)
+0.005
+#2. Mobility exponent n
+3
+#3. Interaction exponent m
+2
+#-------------------------------
+#-----Inclination Constants-----
+#-------------------------------
+#1. Bond number
+4.2
+#2. Substrate Angle (Degrees)
+35
+#3. Contact Angle (Degrees)
+25
+#-------------------------------
+#-----Vibration Constants-----
+#-------------------------------
+#1. Vibration amplitude
+0
+#2. Force Angle ψ (Degrees)
+0
+#3. Force Period
+0
+#-------------------------------
+#-----Evaporation Constants-----
+#-------------------------------
+#1. kappa
+0.005
+#2. delta
+0.001
+#3. Evaporation factor (E)
+0.01
+#-------------------------------
+#-----Simulation Parameters-----
+#-------------------------------
+#1. Tend
+5
+#2. Level Min
+7
+#3. Level Max
+7
+#-------------------------------
+#----Heterogeneity Parameters---
+#-------------------------------
+#0-7. Parameters (same line)
+#1.p0 2.p1 3.p2 4.p3 5.p4 6.p5 7.p6 8.p7
+0.0 0.1 0.21 0.55 8.0 7.0 0.018 0.60
+

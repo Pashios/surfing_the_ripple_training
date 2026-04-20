@@ -44,6 +44,7 @@ restart-*
 # Keep tracked assets (logo, figures used in docs)
 !.assets/**
 !**/saintVenant.png
+!parameters.dat
 
 # --- Backups / scratch ---
 *.bak
